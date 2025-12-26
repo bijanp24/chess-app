@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+data/
+AGENT_PRIMER.md
+.claude/
+*.json
+blog-posts/
